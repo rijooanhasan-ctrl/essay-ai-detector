@@ -1,0 +1,17 @@
+[
+  {
+    "id": "h_5",
+    "topic": "Social Impact",
+    "source": "Johns Hopkins University - Essays That Worked",
+    "license": "Educational Open Access (CC-BY-NC)",
+    "text": "The community garden was a patch of dry dirt and overgrown weeds when we first arrived. Many neighbors walked past it with indifferent glances, seeing only a neglected lot. But I saw potential. I started knocking on doors, organizing weekend cleanups, and soliciting seed donations from local nurseries. It took three months of planting, watering, and heavy digging, but the patch transformed. Now, tomatoes climb green trellises and sunflowers lean toward the street. The garden did not just produce vegetables; it cultivated connections. Neighbors who had never spoken before now share recipes and trade gardening tips over the fence. Leading this project taught me that sustainable change does not require massive budgets; it begins with community organization and cooperative action.",
+    "label": 0
+  },
+  {
+    "id": "m_5",
+    "topic": "Social Impact",
+    "generator": "Claude 3.5 Sonnet - Summary AI Prompt",
+    "text": "Community service is an essential activity that benefits both the volunteer and society. Throughout my high school career, I volunteered at several local shelter projects. Furthermore, these activities play a vital role in raising awareness about social issues. My experiences in organizing volunteer efforts allowed me to build strong leadership skills. I worked with diverse teams to manage food drives and resource distribution. Consequently, we were able to support many families in need. In conclusion, I plan to continue my volunteer work during my college years. I believe that your university's emphasis on social responsibility matches my personal vision.",
+    "label": 1
+  }
+]

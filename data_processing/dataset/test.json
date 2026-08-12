@@ -1,0 +1,17 @@
+[
+  {
+    "id": "h_1",
+    "topic": "Personal Growth & Memory",
+    "source": "Hamilton College - Publicly Available Admissions Samples",
+    "license": "Educational Open Access (CC-BY-NC)",
+    "text": "My grandfather always carried a small, tarnished brass pocketwatch in his waistcoat, even though it hadn't ticked since the spring of 1974. He would wind it daily, spinning the crown with his calloused, ink-stained thumbs. As a child, I found this ritual baffling. Why spend time maintaining an object that could no longer tell time? It wasn't until I sat at his mahogany desk after his passing, surrounded by half-finished blueprints of bridges he had designed, that I understood. The watch wasn't a tool for measuring seconds; it was a physical manifestation of momentum. For him, the act of winding was a daily promise to keep moving, to keep creating, even when the mechanisms of life seemed frozen. This philosophy of deliberate momentum is what drove me to engineering. I don't just want to build structures; I want to build things that endure, carrying their history forward while remaining active forces in the present.",
+    "label": 0
+  },
+  {
+    "id": "m_2",
+    "topic": "Art & Expression",
+    "generator": "Claude 3 Sonnet - Formal Summary Prompt",
+    "text": "Art has always served as a crucial medium for human expression and emotional release. Throughout my youth, I engaged in painting and sketching to discover my inner voice. Furthermore, art plays an essential role in fostering critical thinking and visual literacy. In high school, I was fortunate to participate in several exhibitions. These experiences significantly enhanced my understanding of artistic techniques. I explored watercolor, oil painting, and digital media formats. Consequently, I learned that perseverance is key to creative success. In conclusion, I aspire to pursue fine arts at your esteemed institution. I believe that your curriculum will provide me with the necessary tools to make a meaningful impact in the creative industry.",
+    "label": 1
+  }
+]

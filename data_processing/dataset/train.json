@@ -1,0 +1,47 @@
+[
+  {
+    "id": "h_4",
+    "topic": "Family & Migration",
+    "source": "Admissions Archive - Open Access",
+    "license": "Educational Open Access (CC-BY-NC)",
+    "text": "Every Sunday morning, the kitchen became a steam-filled factory. My grandmother, moving with the efficiency of a seasoned general, rolled out thin sheets of dough, while my mother prepared the spiced pork filling. I was the official wrapper. My early attempts at folding dumplings were disasters\u2014too much filling left them bursting, while too little resulted in hollow pockets of dough. Through these weekly sessions, I listened to stories of their life in Guangzhou, of leaving everything behind to build a new life in Boston. The dumpling folding was more than cooking; it was a physical bridge connecting three generations. Now, as I prepare to leave for college, I carry not just a recipe book, but the resilient spirit of the women who taught me that patience and care can turn simple ingredients into a community.",
+    "label": 0
+  },
+  {
+    "id": "h_2",
+    "topic": "Art & Expression",
+    "source": "Johns Hopkins University - Essays That Worked",
+    "license": "Educational Open Access (CC-BY-NC)",
+    "text": "The clay on my wheel spun in a dizzying grey blur, defying my attempts to center it. Every time I pressed my palms against the wet surface, the cylinder wobbled and collapsed into a shapeless heap. For weeks, ceramics was a exercise in frustration. My classmates produced elegant vases and uniform bowls, while my shelf accumulated lopsided lumps. I wanted to control the medium, to force the clay to bend to my initial sketch. But throwing pottery is not a battle of wills; it is a conversation. I learned to soften my touch, adjusting my hand pressure to the clay's natural moisture and speed. That wobbly cylinder taught me how to navigate unpredictability. In learning to co-exist with the medium rather than dominate it, I discovered a patient, iterative approach to problem-solving that I now bring to my scientific experiments.",
+    "label": 0
+  },
+  {
+    "id": "h_3",
+    "topic": "Science & Curiosity",
+    "source": "MIT Admissions Blog - Public Student Logs",
+    "license": "Educational Open Access (CC-BY-NC)",
+    "text": "My basement smells faintly of solder and vinegar. It is a sanctuary of discarded computers, half-assembled drone frames, and jars of copper sulfate crystals. My most ambitious project began when I rescued a broken cathode-ray tube television from a neighbor's curb. While my peers spent their summers playing video games, I spent mine reading decades-old engineering manuals and learning how to safely discharge high-voltage capacitors. There is a specific thrill in restoring life to obsolete machinery. When the static screen finally crackled to life, displaying a bright green dot, I didn't just see a working TV; I saw the physical manifestation of electrical theory. This drive to dissect, understand, and rebuild is why I want to major in physics.",
+    "label": 0
+  },
+  {
+    "id": "m_4",
+    "topic": "Family & Migration",
+    "generator": "GPT-4o mini - Narrative AI Rewrite",
+    "text": "Family traditions are crucial because they preserve our cultural heritage and identity. In my family, we gather every weekend to cook traditional meals and share stories. Furthermore, these gatherings play an essential role in maintaining family bonds across generations. My mother taught me the importance of cooking with patience and care. These experiences allowed me to understand my background and appreciate my heritage. Additionally, I realized that cooking is a universal language that brings people together. In conclusion, I intend to carry these values with me to college. I am confident that my appreciation for diversity and community will enable me to contribute positively to your university campus.",
+    "label": 1
+  },
+  {
+    "id": "m_3",
+    "topic": "Science & Curiosity",
+    "generator": "Llama 3 Instruct - Template Prompt",
+    "text": "Science represents a testament to human curiosity and our relentless search for truth. Since my childhood, I have been deeply fascinated by scientific principles and experiments. In today's modern world, physics is an essential cornerstone of engineering progress. Moreover, it plays a vital role in developing innovative technologies that improve human lives. In my high school physics lab, I spent hours researching quantum mechanics and circuit behaviors. These academic pursuits allowed me to acquire valuable critical thinking abilities. In conclusion, I hope to major in physics at your prestigious university. I am confident that your state-of-the-art facilities will help me achieve my goals of becoming a dedicated researcher.",
+    "label": 1
+  },
+  {
+    "id": "m_1",
+    "topic": "Personal Growth & Memory",
+    "generator": "GPT-3.5 - Clich\u00e9 Transition Prompt",
+    "text": "Throughout my academic journey, I have developed a strong passion for computer science and technology. In today's digital age, computer science has become an essential field of study. Furthermore, it plays a vital role in addressing complex global challenges. During my high school years, I participated in several coding projects and clubs. These experiences allowed me to acquire practical skills in programming languages. I learned Python, Java, and web development technologies. Additionally, I worked with a team to build a mobile application for local charities. This project was highly successful and benefited many people in our community. In conclusion, I hope to continue my studies at your prestigious university. I am confident that your program will prepare me for a successful career in software engineering.",
+    "label": 1
+  }
+]
